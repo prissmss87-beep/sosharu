@@ -19,7 +19,6 @@ app.get('/users', (req, res) => {
 app.listen(3000)
 
 /*
-user: Smander
-password: 6bgV7VXtAv22pKzs
+
 
 */
