@@ -12,9 +12,11 @@
   "license": "ISC",
   "type": "module",
   "dependencies": {
+    "@prisma/client": "^7.4.2",
     "express": "^5.2.1"
   },
   "devDependencies": {
+    "@types/node": "^25.3.3",
     "prisma": "^7.4.2"
   }
 }
